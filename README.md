@@ -3,7 +3,7 @@
 Merhaba, ben **Orhan Ali Enuştekin**.  
 İstanbul’da yaşayan, **Full-Stack Developer** ve **genç bir girişimciyim**.
 
-Henüz 17 yaşındayım ama olayım yaş değil, **vizyon**.
+Henüz 18 yaşındayım ama olayım yaş değil, **vizyon**.
 
 ---
 
